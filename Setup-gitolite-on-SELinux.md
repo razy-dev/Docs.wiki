@@ -60,13 +60,19 @@
   |       ..  .     |
   |        .+o      |
   +-----------------+
+
+  ]$ su - git
+  ]$ ssh-keygen -t rsa
+  ...
   ```
 
 3. Set git-admin to gitolite admin
 
   ```bash
-  # copy git-admin's public key(id_rsa.pub) to git
-  ]$
+  # copy git-admin's public key(id_rsa.pub)
+  ]$ su - root
+  ]# cp /data/git-admin/.ssh/id_rsa.pub /data/git/.ssh/git-admin.pub
+  ]# chown git:git /data/git/.ssh/git-admin.pub
   ```
 
 
