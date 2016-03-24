@@ -1,6 +1,5 @@
 ## Install Git 
 1. Check Git package
-
   ```bash
   ]$ su - root
   ]# yum list installed git*
@@ -8,7 +7,6 @@
   ```
 
 2. Install Git package
-
   ```bash
   ]$ su - root
   ]# yum install git
@@ -20,7 +18,6 @@
   * GITOLITE ADMIN PATH : /data/git-admin
 
 1. Create User
-
   ```bash
   # git repository user
   ]# adduser -d /data/git
@@ -36,7 +33,6 @@
   ```
 
 2. git-admin ssh-keygen
-
   ```bash
   ]$ su - git-admin
   ]$ ssh-keygen -t rsa
@@ -66,14 +62,80 @@
   ...
   ```
 
-3. Set git-admin to gitolite admin
-
+3. Copy git-admin's public key(id_rsa.pub) to git's home
   ```bash
-  # copy git-admin's public key(id_rsa.pub)
   ]$ su - root
   ]# cp /data/git-admin/.ssh/id_rsa.pub /data/git/.ssh/git-admin.pub
   ]# chown git:git /data/git/.ssh/git-admin.pub
   ```
 
+4. Clone gitolite from github & Set gitolite
+  ```bash
+  ]$ su - git
+  ]$ cd ~
+  ]$ mkdir ~/bin
+  ]$ git clone https://github.com/sitaramc/gitolite.git
+  ]$ gitolite/install -ln
+  ]$ gitolite setup -pk .ssh/git-admin.pub
+  ]$ ls -al
+  drwxrwxr-x. 2 git  git  4096 Mar 21 18:01 bin
+  drwxr-xr-x. 6 git  git  4096 Mar 21 17:44 gitolite       # gitolite install(clone) path
+  drwx------. 6 git  git  4096 Mar 21 18:03 .gitolite      # gitolite admin
+  -rw-------. 1 git  git  6998 Mar 21 18:03 .gitolite.rc
+  -rw-------. 1 git  git    12 Mar 21 18:03 projects.list
+  drwx------. 4 git  git  4096 Mar 21 18:03 repositories   # git repository path
+  drwx------. 2 git  git  4096 Mar 21 18:03 .ssh
+  ```
 
+  * check gitolite shell
+  ```bash
+  ]$ su - git-admin
+  ]$ ssh git@localhost info
+  hello git-admin, this is git@your_host_name running gitolite3 v3.6.5-2-g98c167b on git 1.7.1
+  R W    gitolite-admin
+  ```
+  
+  * if not. check .ssh/authorized_keys.
+  ```bash
+  ]$ su - git
+  ]$ vi ~/.ssh/authorized_keys
+  # gitolite start
+  command="/data/git/gitolite/src/gitolite-shell git-admin", ....
+  .....
+  # gitolite end
+  ```
+  remove all text, except for '# gitolite start ~ # gitolite end'
+  
+5. Clone gitolite-admin
+  ```bash
+  ]$ su - git-admin
+  ]$ cd ~
+  ]$ git clone  git@localhost:gitolite-admin.git
+  ```
+  
+## Simple gitolite admin
 
+1. Add user
+  ```bash
+  ]$ su - git-admin
+  ]$ cp userid.pub ~/gitolite-admin/keydir
+  ]$ git add
+  ]$ git commit -a -m"add uesr 'userid'"
+  ]$ git push
+  ```
+
+2. Add repository
+  ```bash
+  ]$ su - git-admin
+  ]$ vi ~/gitolite-admin/conf/gitolite.conf
+
+  repo gitolite-admin
+      RW+     =   git-admin
+
+  ...
+  # create new repository
+  repo new_repository
+      RW+     =   userid
+  ...
+  ```
+  
