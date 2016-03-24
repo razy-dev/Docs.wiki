@@ -1,12 +1,13 @@
 ## Install Git 
-1. Check Git package
+#### 1. Check Git package
+  
   ```bash
   ]$ su - root
   ]# yum list installed git*
   ]# yum list git*
   ```
 
-2. Install Git package
+#### 2. Install Git package
   ```bash
   ]$ su - root
   ]# yum install git
@@ -17,7 +18,7 @@
   * GIT REPOSITOYR PATH : /data/git
   * GITOLITE ADMIN PATH : /data/git-admin
 
-1. Create User
+#### 1. Create User
   ```bash
   # git repository user
   ]# adduser -d /data/git
@@ -32,7 +33,7 @@
   ]# restorecon -R -v /data/git-admin/.ssh
   ```
 
-2. git-admin ssh-keygen
+#### 2. git-admin ssh-keygen
   ```bash
   ]$ su - git-admin
   ]$ ssh-keygen -t rsa
@@ -62,14 +63,14 @@
   ...
   ```
 
-3. Copy git-admin's public key(id_rsa.pub) to git's home
+#### 3. Copy git-admin's public key(id_rsa.pub) to git's home
   ```bash
   ]$ su - root
   ]# cp /data/git-admin/.ssh/id_rsa.pub /data/git/.ssh/git-admin.pub
   ]# chown git:git /data/git/.ssh/git-admin.pub
   ```
 
-4. Clone gitolite from github & Set gitolite
+#### 4. Clone gitolite from github & Set gitolite
   ```bash
   ]$ su - git
   ]$ cd ~
@@ -106,7 +107,7 @@
   ```
   remove all text, except for '# gitolite start ~ # gitolite end'
   
-5. Clone gitolite-admin
+#### 5. Clone gitolite-admin
   ```bash
   ]$ su - git-admin
   ]$ cd ~
@@ -115,7 +116,7 @@
   
 ## Simple gitolite admin
 
-1. Add user
+#### 1. Add user
   ```bash
   ]$ su - git-admin
   ]$ cd ~/gitolite-admin
@@ -126,7 +127,7 @@
   ]$ git push
   ```
 
-2. Add repository
+#### 2. Add repository
   ```bash
   ]$ su - git-admin
   ]$ cd ~/gitolite-admin
