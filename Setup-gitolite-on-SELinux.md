@@ -27,7 +27,9 @@
   ]# semanage fcontext -a -t user_home_dir_t /data/git
   ]# semanage fcontext -a -t ssh_home_t "/data/git/.ssh(/.*)?"
   ]# restorecon -R -v /data/git/.ssh
+  ```
 
+  ```bash
   # gitolite admin user
   ]# adduser -d /data/git-admin
 
