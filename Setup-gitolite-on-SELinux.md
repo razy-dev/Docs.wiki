@@ -129,6 +129,7 @@
   ]$ su - git-admin
   ]$ cd ~/gitolite-admin
   ]$ git pull
+
   ]$ cp userid.pub ~/gitolite-admin/keydir
   ]$ git add
   ]$ git commit -a -m"add uesr 'userid'"
@@ -140,6 +141,7 @@
   ]$ su - git-admin
   ]$ cd ~/gitolite-admin
   ]$ git pull
+
   ]$ vi ~/gitolite-admin/conf/gitolite.conf
 
   repo gitolite-admin
@@ -157,3 +159,5 @@
   ]$ git push
   ```
   
+## gitolite admin on Windows
+//ToDo
