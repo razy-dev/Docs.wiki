@@ -1,6 +1,6 @@
 # Docs
 ## GIT
-* [gitolite](https://github.com/razy-dev/Docs/wiki/gitolite)
+* [Setup gitolite on SLinux](Setup gitolite on SLinux)
 
 ## libGDX
 ### [libGDX]
