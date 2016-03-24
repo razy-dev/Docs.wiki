@@ -118,6 +118,8 @@
 1. Add user
   ```bash
   ]$ su - git-admin
+  ]$ cd ~/gitolite-admin
+  ]$ git pull
   ]$ cp userid.pub ~/gitolite-admin/keydir
   ]$ git add
   ]$ git commit -a -m"add uesr 'userid'"
@@ -127,6 +129,8 @@
 2. Add repository
   ```bash
   ]$ su - git-admin
+  ]$ cd ~/gitolite-admin
+  ]$ git pull
   ]$ vi ~/gitolite-admin/conf/gitolite.conf
 
   repo gitolite-admin
@@ -137,5 +141,7 @@
   repo new_repository
       RW+     =   userid
   ...
+  ]$ git commit -a -m"create repository 'new_repository'"
+  ]$ git push
   ```
   
