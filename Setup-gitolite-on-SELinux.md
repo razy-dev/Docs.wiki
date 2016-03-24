@@ -22,12 +22,16 @@
   ```bash
   # git repository user
   ]# adduser -d /data/git
+
+  # set SELinux policy
   ]# semanage fcontext -a -t user_home_dir_t /data/git
   ]# semanage fcontext -a -t ssh_home_t "/data/git/.ssh(/.*)?"
   ]# restorecon -R -v /data/git/.ssh
 
   # gitolite admin user
   ]# adduser -d /data/git-admin
+
+  # set SELinux policy
   ]# semanage fcontext -a -t user_home_dir_t /data/git-admin
   ]# semanage fcontext -a -t ssh_home_t "/data/git-admin/.ssh(/.*)?"
   ]# restorecon -R -v /data/git-admin/.ssh
