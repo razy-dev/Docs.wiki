@@ -150,6 +150,9 @@
   repo new_repository
       RW+     =   userid
   ...
+  ```
+
+  ```bash
   ]$ git commit -a -m"create repository 'new_repository'"
   ]$ git push
   ```
