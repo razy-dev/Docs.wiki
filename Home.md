@@ -1,4 +1,3 @@
-# Docs
 ## GIT
 * [Setup gitolite on SLinux](Setup gitolite on SLinux)
 
