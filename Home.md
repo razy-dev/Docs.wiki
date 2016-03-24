@@ -1,6 +1,6 @@
 # Docs
 ## GIT
-### [gitolite](https://github.com/razy-dev/Docs/wiki/gitolite)
+### [gitolite]
 
 ## libGDX
 ### [libGDX]
