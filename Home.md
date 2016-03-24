@@ -1,10 +1,9 @@
-### Docs
-
+# Docs
 ## GIT
-# [gitolite]
+### [gitolite]
 
 ## libGDX
-# [libGDX]
+### [libGDX]
 
 ## Spring Famework
-# [Spring Famework]
+### [Spring Famework]
