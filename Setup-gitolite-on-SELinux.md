@@ -184,9 +184,8 @@ It's assumed that already setup git & gitolite on Linux Server. <br>
 If not. see [[Setup-gitolite-on-SELinux#3-copy-git-admins-public-keyid_rsapub-to-gits-home]] and clone gitolite-admin to Windows.
 
 * [RUN] Git Bash at C:\Users\USER_ID\.ssh
-  ```bash
-  ]$ scp ./id_rsa.pub git-admin@hostname:/data/git-admin/gitolite-admin/keydir/userid.pub
-  ```
+
+  `]$ scp ./id_rsa.pub git-admin@hostname:/data/git-admin/gitolite-admin/keydir/userid.pub`
 
 #### 5. Commit & push new user & set gitolite admin
 * add new userid
