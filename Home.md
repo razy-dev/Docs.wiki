@@ -3,16 +3,16 @@
 
 ## Settings
 #### SVN
-* ToDo
+* ToDo : [[Setup SVN on SELinux]]
 
 #### Git
 * [Setup gitolite on SELinux](Setup gitolite on SELinux)
 
-#### Tomcat
-* ToDo
-
 #### APM (Apache + PHP + MySQL)
-* ToDo
+* ToDo : [[Setup APM on SELinux]]
+
+#### Tomcat
+* ToDo : [[Setup Tomcaton SELinux]]
 
 ## Development
 #### libGDX
