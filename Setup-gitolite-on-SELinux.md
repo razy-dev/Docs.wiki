@@ -131,9 +131,9 @@
   ]$ git pull
 
   ]$ cp userid.pub ~/gitolite-admin/keydir
-  ]$ git add
+  ]$ git add userid.pub
   ]$ git commit -a -m"add uesr 'userid'"
-  ]$ git push
+  ]$ git push origin master
   ```
 
 #### 2. Add repository
@@ -179,11 +179,29 @@
   ...
   ```
 
-#### 4. Copy ssh key to
+#### 4. Copy ssh key to git-admin
 It's assumed that already setup git & gitolite on Linux Server. <br>
 If not. see [[Setup-gitolite-on-SELinux#3-copy-git-admins-public-keyid_rsapub-to-gits-home]] and clone gitolite-admin to Windows.
 
 * [RUN] Git Bash at C:\Users\USER_ID\.ssh
   ```bash
-  ]$ scp ./id_rsa.pub git-admin@hostname:/data/git-admin/
+  ]$ scp ./id_rsa.pub git-admin@hostname:/data/git-admin/gitolite-admin/keydir/userid.pub
+  ```
+
+#### 5. Commit & push new user & set gitolite admin
+* add new userid
+  ```bash
+  ]$ su - git-admin
+  ]$ cd ~/gitolite-admin
+  ]$ git pull
+
+  ]$ cd ~/gitolite-admin/keydir
+  ]$ git add userid.pub
+  ]$ git commit -a -m"add uesr 'userid'"
+  ]$ git push origin master
+  ```
+
+* add new userid to gitolite admin
+  ```bash
+  ]$ vi 
   ```
