@@ -14,7 +14,7 @@
   ```
 
 ## Install gitolite
-**gitolite setup environment**
+**gitolite setup layout**
   * GIT REPOSITOYR PATH : /data/git
   * GITOLITE ADMIN PATH : /data/git-admin
 
