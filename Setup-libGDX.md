@@ -16,8 +16,15 @@
 #### 1. Config Anroid Studio
 **1.1 Close All Project**
 
-**1.2 Set Maven**
-* D:/02.WorkEnv/0.Common/Maven/conf/settings.xml
+**1.2 Set Gradle**
+* [Configure] - [Settings] - [Build, Executio, Deployment] - [Gradle]
+  
+  ```
+  - Service directory path : D:\02.WorkEnv\0.Common\Gradle
+  ```
+
+**1.3 Set Maven**
+* [EDIT] D:/02.WorkEnv/0.Common/Maven/conf/settings.xml
   ```XML
   <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -26,102 +33,83 @@
   </settings>
   ```
 
-* Set Intellij IDEA
+* [Configure] - [Settings] - [Build, Executio, Deployment] - [Build Tools] - [Maven]
+
   ```
-  [Configure] - [Settings] - [Build, Executio, Deployment] - [Build Tools] - [Maven]
   - User settings file:	D:\02.WorkEnv\0.Common\Maven\conf/settings.xml
   - Loacl repository  :	D:\02.WorkEnv\0.Common\Maven\repository
   ```
+
+* [Configure] - [Settings] - [Build, Executio, Deployment] - [Path Variables]
+
   ```
-  [Configure] - [Settings] - [Build, Executio, Deployment] - [Path Variables]
   - MAVEN_REPOSITORY : D:\02.WorkEnv\0.Common\Maven\repository
   ```
+ 
+##Create libGDX
+####1. Create libGdx Project
+**1. [RUN] gdx-setup.jar**
   ```
-  [Configure] - [Settings] - [Build, Executio, Deployment] - [Gradle]
-  - Service directory path : D:\02.WorkEnv\0.Common\Gradle
+  Name        : YOUR GAME TITLE       eg> My First Game
+  Package     : JAVA PACAKGE NAME     eg> com.first.game
+  Game Class  : CORE MAIN CLASS NAME  eg> MyFirstGame
+  Destination : PRJECT TARGET PATH    eg> C:/Andorid/App/MyFirstGame
+  Android SDK : ANDORID SDK PATH      eg> C:/Andorid/sdk
+
+  Sub Project
+    [x]Desktop      [x]Android      [x]Ios        [ ]Html
+
+  Extensions
+    [ ]Bullet       [ ]FreeType     [ ]Tools      [ ]Contollers   [X]Box2d
+    [ ]Box2dlights  [ ]Ashley       [ ]Ai
+
+  Show Third Party Extentions
+  ...
+
+  Advanced
+    IDEA            [X]
+    Eclpse          [ ]
+    Offline Mode    [ ]
   ```
 
+####2. Copy Libraries
+**2.1 Make 'libs' directory**
+  * PROJECT_HOME/libs
 
-III. Create libGDX
+**2.2 Copy library files to libs**
+  * tween-engine-api.jar
+  * tween-engine-api-sources.jar
+
+####3. Set libGDX Project
+**3.1 Open libGDX Project**
+* [Open an existing Android Studio Project]
+
+  `- Select : PROJECT_HOME/build.gradle`
+
+**3.3 Config tween-engine**
+* ref> https://github.com/libgdx/libgdx/wiki/Universal-Tween-Engine#using-your-local-maven-repository
 	
-1. [RUN] gdx-setup.jar
+* [EDIT] build.gradle (Project: YOUR GAME TITLE)
+  ```
+  ...
+  project(":android") {
+    ...
+    dependencies {
+    ...
+      compile fileTree(dir: './libs', include: '*.jar')
+    }
+  }
+  ...
 
-	Name		: YOUR GAME TITLE
-	Package		: JAVA PACAKGE NAME
-	Game Class	: CORE MAIN CLASS NAME
-	Destination	: PRJECT TARGET PATH
-	Android SDK	: ANDORID SDK PATH
-
-	Sub Project
-		@Desktop | @Android | @iOS | @Html
-
-	Extensions
-		Bullet | FreeType | @Tools | Contollers | @Box2d | Box2dlights | Ashley | Ai
-
-	Show Third Party Extentions
-		...
-
-	Advanced
-		@IDEA | Eclpse | Offline Mode
-
-	[Generate]
-
-
-2. Copy Libraries
-	
-	[CREATE]PROJECT_HOME/libs
-	
-	[COPY]	tween-engine-api.jar, tween-engine-api-sources.jar to PROJECT_HOME/core/libs
-
-
-3. Set libGDX Project
-
-	3.1 Open libGDX Project
-		[Open an existing Android Studio Project]
-		- Select : PRJECT TARGET PATH/build.gradle
-
-
-	3.2 Set Maven
-		
-		[Configure] - [Settings] - [Build, Executio, Deployment] - [Path Variables]
-		- MAVEN_REPOSITORY : D:\02.WorkEnv\0.Common\Maven\repository
-
-
-	3.3 Config tween-engine
-	
-		ref> https://github.com/libgdx/libgdx/wiki/Universal-Tween-Engine#using-your-local-maven-repository
-	
-		[EDIT] build.gradle (Project: YOUR GAME TITLE)
-
-			...
-			project(":android") {
-				...
-				dependencies {
-					...
-					compile fileTree(dir: './libs', include: '*.jar')
-				}
-			}
-			...
-
-			...
-			project(":core") {
-				apply plugin: "java"
-
-
-				dependencies {
-					compile "com.badlogicgames.gdx:gdx:$gdxVersion"
-					compile "com.badlogicgames.gdx:gdx-box2d:$gdxVersion"
-					compile fileTree(dir: './libs', include: '*.jar')
-				}
-			}
-			...
-
-		[Build] -[Clean Project]
-
-
-
-Code Style
-
-https://raw.githubusercontent.com/davidhyk/as-googlestyle/master/googlestyle.jar
-
-[File] - [Import Settings..]
+  ...
+  project(":core") {
+    apply plugin: "java"
+    dependencies {
+      compile "com.badlogicgames.gdx:gdx:$gdxVersion"
+      compile "com.badlogicgames.gdx:gdx-box2d:$gdxVersion"
+      compile fileTree(dir: './libs', include: '*.jar')
+    }
+  }
+  ...
+  ```
+* [Build] -[Clean Project]
