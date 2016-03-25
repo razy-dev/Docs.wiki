@@ -1,23 +1,25 @@
-## Overview
+#### Overview
 * [[Development Environment]]
 
-## Settings
-#### SVN
+---
+#### Settings
+###### SVN
 * ToDo : [[Setup SVN on SELinux]]
 
-#### Git
+###### Git
 * [[Setup gitolite on SELinux]]
 
-#### APM (Apache + PHP + MySQL)
+###### APM (Apache + PHP + MySQL)
 * ToDo : [[Setup APM on SELinux]]
 
-#### Tomcat
+###### Tomcat
 * ToDo : [[Setup Tomcaton SELinux]]
 
-## Development
-#### libGDX
+---
+#### Development
+###### libGDX
 * [[Setup libGDX]]
 * [[Development with libGDX]]
 
-#### Spring Famework
+###### Spring Famework
 * [[Setup Spring Environment on Windows]]
