@@ -73,23 +73,21 @@
     Offline Mode    [ ]
   ```
 
-####2. Copy Libraries
-**2.1 Make 'libs' directory**
-  * PROJECT_HOME/libs
-
-**2.2 Copy library files to libs**
-  * tween-engine-api.jar
-  * tween-engine-api-sources.jar
-
 ####3. Set libGDX Project
 **3.1 Open libGDX Project**
 * [Open an existing Android Studio Project]
 
   `- Select : PROJECT_HOME/build.gradle`
 
-**3.3 Config tween-engine**
-* ref> https://github.com/libgdx/libgdx/wiki/Universal-Tween-Engine#using-your-local-maven-repository
-	
+**3.2 Config tween-engine**
+ref> https://github.com/libgdx/libgdx/wiki/Universal-Tween-Engine#using-your-local-maven-repository
+
+* Make 'libs' directory**
+  * PROJECT_HOME/libs
+
+*  Copy library files to libs**
+  * PROJECT_HOME/libs/**tween-engine-api.jar**
+  * PROJECT_HOME/libs/**tween-engine-api-sources.jar**
 * [EDIT] build.gradle (Project: YOUR GAME TITLE)
   ```
   ...
