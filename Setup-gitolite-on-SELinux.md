@@ -160,4 +160,30 @@
   ```
   
 ## gitolite admin on Windows
-//ToDo
+#### 1. Download Git for Windows
+* https://git-scm.com/download/win
+
+#### 2. Install Git for Windows
+* Adjust your PATH environment
+
+`select "Run Git from Windows Command Prompt"`
+
+* Configuring the line ending conversions
+
+`select "Checkout Windows-style, commit Unix-style line endings"`
+
+#### 3. SSH Key Gen
+* [RUN] Git Bash
+  ```bash
+  ]$ ssh-keygen -t rsa (key created at C:\Users\USER_ID\.ssh)
+  ...
+  ```
+
+#### 4. Copy ssh key to
+It's assumed that already setup git & gitolite on Linux Server. <br>
+If not. see [[Setup-gitolite-on-SELinux#3-copy-git-admins-public-keyid_rsapub-to-gits-home]] and clone gitolite-admin to Windows.
+
+* [RUN] Git Bash at C:\Users\USER_ID\.ssh
+  ```bash
+  ]$ scp ./id_rsa.pub git-admin@hostname:/data/git-admin/
+  ```
