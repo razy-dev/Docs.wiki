@@ -81,7 +81,7 @@
 
 **3.2 Config tween-engine**
 
-ref> [Universal-Tween-Engine#using-your-local-maven-repository](Universal-Tween-Engine#using-your-local-maven-repository)
+ref> https://github.com/libgdx/libgdx/wiki/Universal-Tween-Engine#using-your-local-maven-repository
 
 * Make 'libs' directory**
   * PROJECT_HOME/libs
