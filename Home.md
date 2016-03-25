@@ -1,8 +1,8 @@
 ## GIT
-* [Setup gitolite on SLinux](Setup gitolite on SELinux)
+* (Setup gitolite on SELinux)
 
 ## libGDX
-### [libGDX]
+* (Development with libGDX)
 
 ## Spring Famework
-### [Spring Famework]
+* (Setup Spring Famework)
