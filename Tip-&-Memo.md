@@ -22,7 +22,7 @@
 
 #### Etc
     ]# ln -s /tmp/one/two target
-    ]# scp -r ./upload userid@hostname:upload_path
+    ]# scp -r ./upload userid@hostname:upload_path/file_name
 
 ## IntelliJ (Android Studio)
 #### Apply Google Code Style**
