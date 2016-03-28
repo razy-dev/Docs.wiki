@@ -1,19 +1,28 @@
 ## LINUX
 #### YUM
-* ]# yum list installed PACKAGE_NAME
-* ]# yum remove PACKAGE_NAME
-* ]# rpm -ql PACKAGE_NAME
+    ]# yum list installed PACKAGE_NAME
+    ]# yum remove PACKAGE_NAME
+    ]# rpm -ql PACKAGE_NAME
 
 #### OS Version
-* ]# grep . /etc/*-release
+    ]# grep . /etc/*-release
 
 #### SELinux
-* ]# ls -alZ
-* ]# vi /etc/sysconfig/selinux
+    ]# ls -alZ
+    ]# vi /etc/sysconfig/selinux
+
+    ]# yum provides /usr/sbin/semanage
+    ]# yum whatprovides /usr/sbin/semanage
+    ]# yum -y install policycoreutils-python
+
+    ]# mkdir -p /data/www
+    ]# semanage fcontext -a -t httpd_sys_content_t "/data/www(/.*)?"
+    ]# chcon -Rv --user=system_u --type=httpd_sys_content_t /data/www
+    ]# restorecon -Rv /data
 
 #### Etc
-* ]# ln -s /tmp/one/two target
-* ]# scp -r ./upload userid@hostname:upload_path
+    ]# ln -s /tmp/one/two target
+    ]# scp -r ./upload userid@hostname:upload_path
 
 ## IntelliJ (Android Studio)
 #### Apply Google Code Style**
@@ -27,3 +36,10 @@
 ## JavaScript / JQuery
 #### Event Controll
 * e.preventDefault();
+
+## MySQL
+    mysql> use mysql;
+    mysql> GRANT ALL ON [DATABASE].* to [USERID]@'%' IDENTIFIED BY '[PASSWORD]';
+    mysql> GRANT ALL ON [DATABASE].* to [USERID]@'[HOST]' IDENTIFIED BY '[PASSWORD]';
+    mysql> delete from user where password = '';
+    mysql> FLUSH PRIVILEGES;
