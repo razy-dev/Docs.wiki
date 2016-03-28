@@ -46,7 +46,7 @@ Event for actor input: touch, mouse, keyboard, and scroll.
 
 [InputEvent](#inputevent)를 받아 적절한 Method 를 호출 한다.
 
-기본적으로 호출 되는(InputListener에 정의된) Method 는 빈 Method 이며, 구현 시 다음 예제와 같이 적절히 Override 된다.
+기본적으로 호출 되는(InputListener에 정의된) Method 는 빈 Method 이며, 구현 시 다음 예제와 같이 적절히 Override 한다.
 
   ```java
   actor.addListener(new InputListener() {
@@ -63,10 +63,41 @@ Event for actor input: touch, mouse, keyboard, and scroll.
 
 ---
 #### Stage
-*  com.badlogic.gdx.scenes.scene2d.Stage
+*  com.badlogic.gdx.scenes.scene2d.**Stage**
   * public class Stage
   * extends InputAdapter
   * implements Disposable
 
 [Actor](#actor) 및 [Group](#group) 을 포함하는 2D 그래픽 요소.
-[Stage](#stage)는 [Viewport](#vewport)를 처리하고, 입력 이벤트를 하위 요소에 전달.
+[Stage](#stage)는 [Viewport](#vewport)를 처리하고, 입력 이벤트를 하위 요소([Actors](#actor))에 전달.
+setViewport(Viewport) controls the coordinates used within the stage and sets up the camera used to convert between stage coordinates and screen coordinates.
+
+---
+#### Actor
+*  com.badlogic.gdx.scenes.scene2d.**Actor**
+  * public class Actor
+  * extends java.lang.Object
+
+2D scene graph node. An actor has a position, rectangular size, origin, scale, rotation, Z index, and color. The position corresponds to the unrotated, unscaled bottom left corner of the actor. The position is relative to the actor's parent. The origin is relative to the position and is used for scale and rotation.
+An actor has a list of in progress actions that are applied to the actor (often over time). These are generally used to change the presentation of the actor (moving it, resizing it, etc). See act(float), Action and its many subclasses.
+
+An actor has two kinds of listeners associated with it: "capture" and regular. The listeners are notified of events the actor or its children receive. The regular listeners are designed to allow an actor to respond to events that have been delivered. The capture listeners are designed to allow a parent or container actor to handle events before child actors. See fire(com.badlogic.gdx.scenes.scene2d.Event) for more details.
+
+An InputListener can receive all the basic input events. More complex listeners (like ClickListener and ActorGestureListener) can listen for and combine primitive events and recognize complex interactions like multi-touch or pinch.
+
+---
+#### Group
+*  com.badlogic.gdx.scenes.scene2d.**Group**
+  * public class Group
+  * extends Actor
+  * implements Cullable
+
+
+---
+## com.badlogic.gdx.utils.viewport
+#### InputEvent
+*  com.badlogic.gdx.utils.viewport.**Viewport**
+  * public abstract class Viewport
+  * extends java.lang.Object
+
+Manages a Camera and determines how world coordinates are mapped to and from the screen.
