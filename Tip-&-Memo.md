@@ -38,6 +38,7 @@
 * e.preventDefault();
 
 ## MySQL
+#### Create User
     mysql> use mysql;
     mysql> GRANT ALL ON [DATABASE].* to [USERID]@'%' IDENTIFIED BY '[PASSWORD]';
     mysql> GRANT ALL ON [DATABASE].* to [USERID]@'[HOST]' IDENTIFIED BY '[PASSWORD]';
