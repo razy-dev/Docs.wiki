@@ -1,5 +1,5 @@
 ## com.badlogic.gdx
-#### Application
+#### [Application](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/Application.html)
 *  com.badlogic.gdx.**Application**
   * public _interface_ Application
 
