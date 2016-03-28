@@ -45,7 +45,8 @@ Event for actor input: touch, mouse, keyboard, and scroll.
   * implements EventListener
 
 [InputEvent](#inputevent)를 받아 적절한 Method 를 호출 한다.
-기본적으로 호출 되는 Method 는 빈 Method 이며, 구현 시 적절히 Override 된다.
+
+기본적으로 호출 되는(InputListener에 정의된) Method 는 빈 Method 이며, 구현 시 다음 예제와 같이 적절히 Override 된다.
 
   ```java
   actor.addListener(new InputListener() {
@@ -57,8 +58,10 @@ Event for actor input: touch, mouse, keyboard, and scroll.
         public void touchUp (InputEvent event, float x, float y, int pointer, int button) {
                 Gdx.app.log("Example", "touch done at (" + x + ", " + y + ")");
         }
- });
+  });
   ```
+
+---
 #### Stage
 *  com.badlogic.gdx.scenes.scene2d.Stage
   * public class Stage
