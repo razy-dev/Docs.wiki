@@ -25,7 +25,7 @@
     ]# scp -r ./upload userid@hostname:upload_path/file_name
 
 ## IntelliJ (Android Studio)
-#### Apply Google Code Style**
+#### Apply Google Code Style
 * https://raw.githubusercontent.com/davidhyk/as-googlestyle/master/googlestyle.jar
 * [File] - [Import Settings..]
 
