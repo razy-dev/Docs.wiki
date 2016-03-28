@@ -14,7 +14,7 @@
 * ToDo : [[Setup APM on SELinux]]
 
 ###### Tomcat
-* ToDo : [[Setup Tomcaton SELinux]]
+* ToDo : [[Setup Tomcat on SELinux]]
 
 ---
 #### Development
