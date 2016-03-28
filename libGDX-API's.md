@@ -89,11 +89,11 @@ An InputListener can receive all the basic input events. More complex listeners 
 #### Group
 *  com.badlogic.gdx.scenes.scene2d.**Group**
   * public class Group
-  * extends Actor
+  * extends [Actor](#actor)
   * implements Cullable
 
-2D scene graph node that may contain other actors.
-Actors have a z-order equal to the order they were inserted into the group. Actors inserted later will be drawn on top of actors added earlier. Touch events that hit more than one actor are distributed to topmost actors first.
+2D scene graph node that may contain other [actors](#actor).
+[Actors](#actor) have a z-order equal to the order they were inserted into the group. [Actors](#actor) inserted later will be drawn on top of actors added earlier. Touch events that hit more than one [actor](#actor) are distributed to topmost [actors](#actor) first.
 
 ---
 ## com.badlogic.gdx.utils.viewport
