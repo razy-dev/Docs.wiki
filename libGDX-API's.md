@@ -6,14 +6,14 @@
 An Application is the main entry point of your project.
 
 ---
-#### ApplicationListener
+#### [ApplicationListener](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/ApplicationListener.html)
 *  com.badlogic.gdx.**ApplicationListener**
   * public _interface_ ApplicationListener
 
 An ApplicationListener is called when the [Application](#application) is created, resumed, rendering, paused or destroyed.
     
 ---
-#### Game 
+#### [Game](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/Game.html) 
 *  com.badlogic.gdx.**Game**
   * public _abstract_ class Game
   * extends java.lang.Object
@@ -22,7 +22,7 @@ An ApplicationListener is called when the [Application](#application) is created
 [ApplicationListener](#applicationlistener) 구현 메서드의 동작을 [Screen](#screen)에 위임한다.
 
 ---
-#### Screen
+#### [Screen](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/Screen.html)
 *  com.badlogic.gdx.**Screen**
   * public _interface_ Screen
 
@@ -30,7 +30,7 @@ An ApplicationListener is called when the [Application](#application) is created
 
 ---
 ## com.badlogic.gdx.scenes.scene2d
-#### InputEvent
+#### [InputEvent](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/scenes/scene2d/InputEvent.html)
 *  com.badlogic.gdx.scenes.scene2d.**InputEvent**
   * public class InputEvent
   * extends Event
@@ -38,7 +38,7 @@ An ApplicationListener is called when the [Application](#application) is created
 Event for actor input: touch, mouse, keyboard, and scroll.
 
 ---
-#### InputListener
+#### [InputListener](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/scenes/scene2d/InputListener.html)
 *  com.badlogic.gdx.scenes.scene2d.**InputListener**
   * public class InputListener
   * extends java.lang.Object
@@ -62,7 +62,7 @@ Event for actor input: touch, mouse, keyboard, and scroll.
   ```
 
 ---
-#### Stage
+#### [Stage](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/scenes/scene2d/Stage.html)
 *  com.badlogic.gdx.scenes.scene2d.**Stage**
   * public class Stage
   * extends InputAdapter
@@ -73,7 +73,7 @@ Event for actor input: touch, mouse, keyboard, and scroll.
 setViewport(Viewport) controls the coordinates used within the stage and sets up the camera used to convert between stage coordinates and screen coordinates.
 
 ---
-#### Actor
+#### [Actor](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/scenes/scene2d/Actor.html)
 *  com.badlogic.gdx.scenes.scene2d.**Actor**
   * public class Actor
   * extends java.lang.Object
@@ -86,7 +86,7 @@ An actor has two kinds of listeners associated with it: "capture" and regular. T
 An InputListener can receive all the basic input events. More complex listeners (like ClickListener and ActorGestureListener) can listen for and combine primitive events and recognize complex interactions like multi-touch or pinch.
 
 ---
-#### Group
+#### [Group](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/scenes/scene2d/Group.html)
 *  com.badlogic.gdx.scenes.scene2d.**Group**
   * public class Group
   * extends [Actor](#actor)
@@ -97,7 +97,7 @@ An InputListener can receive all the basic input events. More complex listeners 
 
 ---
 ## com.badlogic.gdx.utils.viewport
-#### InputEvent
+#### [Viewport](https://libgdx.badlogicgames.com/nightlies/docs/api/index.html?com/badlogic/gdx/utils/viewport/Viewport.html)
 *  com.badlogic.gdx.utils.viewport.**Viewport**
   * public abstract class Viewport
   * extends java.lang.Object
