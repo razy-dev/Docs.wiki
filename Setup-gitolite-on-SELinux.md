@@ -191,6 +191,10 @@
     RW+     =  userid
   ...
   ```
+  ```bash
+  ]$ git commit -a -m"Add User to Admin"
+  ]$ git push
+  ```
 
 #### 4. Set User & Repository Group
   ```bash
@@ -214,6 +218,10 @@
     RW+     =	user
     RW+     =	@Group
   ...
+  ```
+  ```bash
+  ]$ git commit -a -m"Modify User & repo"
+  ]$ git push
   ```
 
 
