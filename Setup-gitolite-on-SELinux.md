@@ -13,6 +13,18 @@
   ]# yum install git
   ```
 
+## Setup Simple ssh protocol
+#### 1. Create new repository
+  ```bash
+  ]$ mkdir /data/git
+  ]$ chmod 777 /data/git
+  ]$ cd /data/git (mkdir first)
+  ]$ mkdir MyRepo.git
+  ]$ cd MyRepo.git
+  ]$ git init --bare --shared
+  ]$ chmod -R 777 .
+  ```
+
 ## Install gitolite
 **gitolite setup layout**
   * GIT REPOSITOYR PATH : /data/git
