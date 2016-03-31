@@ -252,10 +252,12 @@
   ```
 * Copy ssh key to git-admin
 
-It's assumed that already setup git & gitolite on Linux Server. <br>
-If not. see [[Setup-gitolite-on-SELinux#3-copy-git-admins-public-keyid_rsapub-to-gits-home]] and clone gitolite-admin to Windows.
+  It's assumed that already setup git & gitolite on Linux Server. <br>
+  If not. see [[Setup-gitolite-on-SELinux#3-copy-git-admins-public-keyid_rsapub-to-gits-home]] and clone gitolite-admin to Windows.
 
-  `]$ scp ./id_rsa.pub git-admin@hostname:/data/git-admin/gitolite-admin/keydir/userid.pub`
+  ```bash
+  ]$ scp ./id_rsa.pub git-admin@hostname:/data/git-admin/gitolite-admin/keydir/userid.pub
+  ```
 
 * gitolite-admin Commit & push on Linux
   * @see [Simple gitolite admin](#simple-gitolite-admin)
