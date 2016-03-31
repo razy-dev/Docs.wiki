@@ -182,41 +182,30 @@
 #### 2. Install Git for Windows
 * Adjust your PATH environment
 
-`select "Run Git from Windows Command Prompt"`
+  `select "Run Git from Windows Command Prompt"`
 
 * Configuring the line ending conversions
 
-`select "Checkout Windows-style, commit Unix-style line endings"`
+  `select "Checkout Windows-style, commit Unix-style line endings"`
 
-#### 3. SSH Key Gen
+#### 3. Add Window User
 * [RUN] Git Bash
+
+  ![Git Bash](http://guides.beanstalkapp.com/version-control/git-on-windows/git-bash.png)
+  
+  ![](https://raw.githubusercontent.com/razy-dev/Docs/master/imgs/git%20bash.png)
+
+* SSH Key gen
   ```bash
   ]$ ssh-keygen -t rsa (key created at C:\Users\USER_ID\.ssh)
   ...
   ```
+* Copy ssh key to git-admin
 
-#### 4. Copy ssh key to git-admin
 It's assumed that already setup git & gitolite on Linux Server. <br>
 If not. see [[Setup-gitolite-on-SELinux#3-copy-git-admins-public-keyid_rsapub-to-gits-home]] and clone gitolite-admin to Windows.
 
-* [RUN] Git Bash at C:\Users\USER_ID\.ssh
-
   `]$ scp ./id_rsa.pub git-admin@hostname:/data/git-admin/gitolite-admin/keydir/userid.pub`
 
-#### 5. Commit & push new user & set gitolite admin
-* add new userid
-  ```bash
-  ]$ su - git-admin
-  ]$ cd ~/gitolite-admin
-  ]$ git pull
-
-  ]$ cd ~/gitolite-admin/keydir
-  ]$ git add userid.pub
-  ]$ git commit -a -m"add uesr 'userid'"
-  ]$ git push origin master
-  ```
-
-* add new userid to gitolite admin
-  ```bash
-  ]$ vi 
-  ```
+* gitolite-admin Commit & push on Linux
+  * @[see](#simple-gitolite-admin)
