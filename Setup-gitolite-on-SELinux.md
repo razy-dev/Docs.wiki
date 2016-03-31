@@ -24,6 +24,10 @@
   ]$ git init --bare --shared
   ]$ chmod -R 777 .
   ```
+#### 2. Git Clone
+  ```bash
+  ]$ git clone user@git.hostname:/data/git/MyRepo.git
+  ```
 
 ## Install gitolite
 **gitolite setup layout**
