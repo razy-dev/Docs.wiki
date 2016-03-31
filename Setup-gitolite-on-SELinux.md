@@ -13,6 +13,7 @@
   ]# yum install git
   ```
 
+
 ## Setup Simple ssh protocol
 #### 1. Create new repository
   ```bash
@@ -28,6 +29,7 @@
   ```bash
   ]$ git clone user@git.hostname:/data/git/MyRepo.git
   ```
+
 
 ## Install gitolite
 **gitolite setup layout**
@@ -138,6 +140,7 @@
   ]$ git clone  git@localhost:gitolite-admin.git
   ```
   
+
 ## Simple gitolite admin
 
 #### 1. Add user
@@ -174,7 +177,46 @@
   ]$ git commit -a -m"create repository 'new_repository'"
   ]$ git push
   ```
-  
+
+#### 3. Add User to Admin
+  ```bash
+  ]$ su - git-admin
+  ]$ cd ~/gitolite-admin
+  ]$ git pull
+
+  ]$ vi ~/gitolite-admin/conf/gitolite.conf
+  ...
+  repo gitolite-admin
+    RW+     =  git-admin
+    RW+     =  userid
+  ...
+  ```
+
+#### 4. Set User & Repository Group
+  ```bash
+  ]$ su - git-admin
+  ]$ cd ~/gitolite-admin
+  ]$ git pull
+
+  ]$ vi ~/gitolite-admin/conf/gitolite.conf
+  ...
+  @admin = git-admin user1 user2 ...
+
+  ...
+  @MyRepos = MyRepo1
+  @MyRepos = MyRepo2
+  @MyRepos = MyRepo3
+  ...
+  repo gitolite-admin
+    RW+     =  @admin
+  ...
+  repo @MyRepos
+    RW+     =	user
+    RW+     =	@Group
+  ...
+  ```
+
+
 ## gitolite admin on Windows
 #### 1. Download Git for Windows
 * https://git-scm.com/download/win
@@ -208,4 +250,4 @@ If not. see [[Setup-gitolite-on-SELinux#3-copy-git-admins-public-keyid_rsapub-to
   `]$ scp ./id_rsa.pub git-admin@hostname:/data/git-admin/gitolite-admin/keydir/userid.pub`
 
 * gitolite-admin Commit & push on Linux
-  * @[see](#simple-gitolite-admin)
+  * @see [Simple gitolite admin](#simple-gitolite-admin)
