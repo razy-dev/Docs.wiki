@@ -68,8 +68,10 @@ Event for actor input: touch, mouse, keyboard, and scroll.
   * extends InputAdapter
   * implements Disposable
 
-[Actor](#actor) 및 [Group](#group) 을 포함하는 2D 그래픽 요소.
-[Stage](#stage)는 [Viewport](#vewport)를 처리하고, 입력 이벤트를 하위 요소([Actors](#actor))에 전달.
+[Actor](#actor) 및 [Group](#group) 을 포함하는 2D 그래픽 요소(container).
+* [Stage](#stage)는 [Viewport](#vewport)를 처리하고
+* 입력 이벤트를 하위 요소([Actors](#actor))에 전달.
+
 setViewport(Viewport) controls the coordinates used within the stage and sets up the camera used to convert between stage coordinates and screen coordinates.
 
 ---
