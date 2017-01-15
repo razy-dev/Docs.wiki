@@ -60,7 +60,7 @@
         $( "a" ).greenify( { color: "RED" } ); // usage plugin. Makes all the links read.
 
   
-* 기본값을 plugin 내부 변수로 정의 하는 방법
+* 기본값을 plugin 내부 변수로 정의 하는 방법 (역자추가)
 
         ...
             $.fn.greenify = function( options ) {
@@ -75,7 +75,7 @@
         $( "a" ).greenify( { color: "RED" } ); // usage plugin. Makes all the links read.
 
   
-* 기본값을 plugin 외부 변수로 정의 하는 방법  
+* 기본값을 plugin 외부 변수로 정의 하는 방법 (역자추가)  
 기본값을 plugin 외부 변수로 정의 할 경우 plugin 사용 전에 기본값을 임의로 변경하여 적용 할 수 있습니다.
 
         ...
