@@ -5,5 +5,6 @@ Index of Make jQuery Plugin
 * [[Writing Stateful plugins with widget factory]]
 
 ---
+[jQuery plugin patterns](https://www.smashingmagazine.com/2011/10/essential-jquery-plugin-patterns/)
 
 
