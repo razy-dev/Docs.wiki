@@ -133,6 +133,8 @@ $( "a" ).showLinkLocation();
     };
 ...
 ```
+.append() 메소드에 콜백 함수를 정의하여 콜백의 반환 값이 각 요소에 추가되도록 합니다.  
+(네이티브 DOM API는 적절한 href 속성을 사용하여 쉽게 액세스 할 수 있기 때문에 .attr () 메서드를 사용하여 href 속성을 검색하지 않습니다.)
 
 ---
 Index of Make jQuery Plugin
