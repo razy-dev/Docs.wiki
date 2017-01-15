@@ -20,7 +20,7 @@ Index of Make jQuery Plugin
     $( "a" ).greenify(); // usage plugin. Makes all the links green.
   
   
-#### Using the each() Method
+### Using the each() Method
 전형적인 jQuery 객체는 모든 DOM 요소에 대한 참조를 포함하므로 jQuery 객체를 종종 컬렉션이라고합니다.  
 특정 요소를 조작하려는 경우 (예 : 데이터 속성 가져 오기, 특정 위치 계산) .each ()를 사용하여 요소를 반복해야합니다. 
 
@@ -33,11 +33,11 @@ Index of Make jQuery Plugin
     }( jQuery ));
 
 
-#### Accepting Options
+### Accepting Options
 플러그인을 사용 할 때 옵션이용하여 플러그인을 사용자 정의 할 수있게 만드는 것이 좋습니다.  
 이렇게하는 가장 쉬운 방법(특히 많은 옵션이있는 경우) 객체 리터럴 형식의 옵션을 사용하는 것입니다.
 
-* 기본값을 plugin 내부에서 직접 지정하는 방법
+* **기본값을 plugin 내부에서 직접 지정하는 방법**
 
         (function ( $ ) {
          
@@ -97,7 +97,7 @@ Index of Make jQuery Plugin
         $( "a" ).greenify(); // usage plugin. Makes all the links read.
 
   
-#### Putting It Together  
+### Putting It Together  
 * 기본 샘플 코드
 
         (function( $ ) {
@@ -142,5 +142,3 @@ Index of Make jQuery Plugin
 * [[Basic plugin creation]]
 * [[Advanced plugin concepts]]
 * [[Stateful plugins with widget factory]]
-
-
