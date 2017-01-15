@@ -6,7 +6,7 @@ Index of Make jQuery Plugin
 
 ---
 ## Basic plugin creation ([원문보기](http://learn.jquery.com/plugins/basic-plugin-creation/))
-#### Basic Plugin Authoring
+### Basic Plugin Authoring
 
     (function ( $ ) {  // Protecting the $ Alias and Adding Scope
 
