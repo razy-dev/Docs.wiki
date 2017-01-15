@@ -2,7 +2,7 @@ Index of Make jQuery Plugin
 * [[Finding evaluating plugins]]
 * [[Basic plugin creation]]
 * [[Advanced plugin concepts]]
-* [[Stateful plugins with widget factory]]
+* [[Writing Stateful plugins with widget factory]]
 
 ---
 ## Advanced plugin concepts ([원문보기](http://learn.jquery.com/plugins/advanced-plugin-concepts/))
@@ -160,4 +160,4 @@ Index of Make jQuery Plugin
 * [[Finding evaluating plugins]]
 * [[Basic plugin creation]]
 * [[Advanced plugin concepts]]
-* [[Stateful plugins with widget factory]]
+* [[Writing Stateful plugins with widget factory]]
