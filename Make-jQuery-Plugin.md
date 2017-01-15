@@ -1,5 +1,7 @@
 * [[Finding evaluating plugins]]
-
+* [[Basic plugin creation]]
+* [[Advanced plugin concepts]]
+* [[Stateful plugins with widget factory]]
 ---
 ## Basic plugin creation ([원문보기](http://learn.jquery.com/plugins/basic-plugin-creation/))
 #### Basic Plugin Authoring
