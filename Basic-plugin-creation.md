@@ -86,7 +86,7 @@ $( "a" ).greenify( { color: "RED" } ); // usage plugin. Makes all the links read
     ```javascript
 ...
     $.fn.greenify = function( options ) {
-        var settings = $.extend( defaults, options );
+        var settings = $.extend( $.fn.greenify.defaults, options );
         ...
     });
 
