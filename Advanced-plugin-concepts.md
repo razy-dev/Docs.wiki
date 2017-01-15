@@ -97,14 +97,63 @@ $.fn.hilight.format = function( txt ) {
 ```
 debug 메서드는 메서드가 정의된 'closure' 내부에서만 사용이 가능 합니다.
 
-### Bob and Sue ([원문보기](https://learn.jquery.com/plugins/advanced-plugin-concepts/#bob-and-sue))
-### Do You See The Problem? ([원문보기](https://learn.jquery.com/plugins/advanced-plugin-concepts/#do-you-see-the-problem))
-### A Better Model ([원문보기](https://learn.jquery.com/plugins/advanced-plugin-concepts/#a-better-model))
-### Don't Create Plugin-specific Syntax ([원문보기](https://learn.jquery.com/plugins/advanced-plugin-concepts/#don-39-t-create-plugin-specific-syntax))
+### Bob and Sue Problem
+plugin에 너무 구체적이 옵션을 사용하여 확장성이 떨어진 경우에 대한 예시
+* Bob and Sue ([원문보기](https://learn.jquery.com/plugins/advanced-plugin-concepts/#bob-and-sue))
+* Do You See The Problem? ([원문보기](https://learn.jquery.com/plugins/advanced-plugin-concepts/#do-you-see-the-problem))
+* A Better Model ([원문보기](https://learn.jquery.com/plugins/advanced-plugin-concepts/#a-better-model))
+* Don't Create Plugin-specific Syntax ([원문보기](https://learn.jquery.com/plugins/advanced-plugin-concepts/#don-39-t-create-plugin-specific-syntax))
+* Give Full Control of Elements ([원문보기](https://learn.jquery.com/plugins/advanced-plugin-concepts/#give-full-control-of-elements))
 
-### Give Full Control of Elements
 ### Provide Callback Capabilities
+플러그인이 이벤트에 의해 구동되는 경우 각 이벤트에 대해 콜백 기능을 제공하는 것이 좋습니다. 또한 사용자 지정 이벤트를 만든 다음 해당 이벤트에 대한 콜백을 제공 할 수 있습니다.
+```javascript
+var defaults = {
+ 
+    // We define an empty anonymous function so that
+    // we don't need to check its existence before calling it.
+    onImageShow : function() {},
+ 
+    // ... rest of settings ...
+ 
+};
+ 
+// Later on in the plugin:
+ 
+nextButton.on( "click", showNextImage );
+ 
+function showNextImage() {
+ 
+    // Returns reference to the next image node
+    var image = getNextImage();
+ 
+    // Stuff to show the image here...
+ 
+    // Here's the callback:
+    settings.onImageShow.call( image );
+}
+```
+
+사용자는 다음과 같이 callback 을 정의 할 수 있습니다.
+```javascript
+$( "ul.imgs li" ).superGallery({
+    onImageShow: function() {
+        $( this ).after( "<span>" + $( this ).attr( "longdesc" ) + "</span>" );
+    },
+ 
+    // ... other options ...
+});
+```
+
 ### Remember, It's a Compromise
+* Flexibility:  
+  How many situations will your plugin be able to deal with?
+* Size:  
+  Does the size of your plugin correspond to its level of functionality?  
+  I.e. Would you use a very basic tooltip plugin if it was 20k in size? – Probably not!
+* Performance:  
+  Does your plugin heavily process the options in any way? Does this affect speed?  
+  Is the overhead caused worth it for the end user?
 
 ---
 Index of Make jQuery Plugin
