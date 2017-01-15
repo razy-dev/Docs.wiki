@@ -1,5 +1,4 @@
-## Finding evaluating plugins ([원문보기](http://learn.jquery.com/plugins/finding-evaluating-plugins/))
-* 생략 ([원문보기](http://learn.jquery.com/plugins/finding-evaluating-plugins/))
+* [[Finding evaluating plugins]]
 
 ---
 ## Basic plugin creation ([원문보기](http://learn.jquery.com/plugins/basic-plugin-creation/))
@@ -92,11 +91,47 @@
 
         $.fn.greenify.defaults.color = "RED";
         $( "a" ).greenify(); // usage plugin. Makes all the links read.
-        
+
   
----
-## Advanced plugin concepts ([원문보기](http://learn.jquery.com/plugins/advanced-plugin-concepts/))
+#### Putting It Together  
+* 기본 샘플 코드
+
+        (function( $ ) {
+         
+            $.fn.showLinkLocation = function() {
+         
+                this.filter( "a" ).each(function() {
+                    var link = $( this );
+                    link.append( " (" + link.attr( "href" ) + ")" );
+                });
+         
+                return this;
+         
+            };
+         
+        }( jQuery ));
+         
+        // Usage example:
+        $( "a" ).showLinkLocation();
+
+* 최적화된 코드
+
+        (function( $ ) {
+         
+            $.fn.showLinkLocation = function() {
+         
+                this.filter( "a" ).append(function() {
+                    return " (" + this.href + ")";
+                });
+         
+                return this;
+         
+            };
+         
+        }( jQuery ));
+
 
 ---
-## Stateful plugins with widget factory ([원문보기](http://learn.jquery.com/plugins/stateful-plugins-with-widget-factory/))
+[[Advanced plugin concepts]]
+[[Stateful plugins with widget factory]]
 
