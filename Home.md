@@ -26,4 +26,5 @@
 * [[Setup Spring Environment on Windows]]
 
 #### javascript & jQuery
+* [[jQuery functions]]
 * [[Make jQuery Plugin]]
