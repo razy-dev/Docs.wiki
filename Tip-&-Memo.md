@@ -49,6 +49,6 @@
 #### Set Window ssh key
 1. create key gen
 2. copy key to 
-  USER_HOME/.ssh/id_rsa (다른 이름은 안된다. 오직 이 이름만 됨)
-  USER_HOME/.ssh/id_rsa_pub (다른 이름은 안된다. 오직 이 이름만 됨)
+  * USER_HOME/.ssh/id_rsa (다른 이름은 안된다. 오직 이 이름만 됨)
+  * USER_HOME/.ssh/id_rsa_pub (다른 이름은 안된다. 오직 이 이름만 됨)
 3. set public key at remote server
