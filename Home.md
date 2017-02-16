@@ -1,3 +1,5 @@
+lazylogic.app@gmail.com
+
 ## Overview
 * [[Development Environment]]
 * [[Tip & Memo]]
