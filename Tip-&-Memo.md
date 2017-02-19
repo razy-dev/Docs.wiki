@@ -29,9 +29,14 @@
 * https://raw.githubusercontent.com/davidhyk/as-googlestyle/master/googlestyle.jar
 * [File] - [Import Settings..]
 
+* you can right-click on your project then Maven > Update Snapshots.
+
 ## Eclipse
 #### Switch Upper/Lower
 * ctrl + shift + x | y
+
+#### maven update
+* you can right-click on your project then Maven > Update Snapshots.
 
 ## JavaScript / JQuery
 #### Event Controll
