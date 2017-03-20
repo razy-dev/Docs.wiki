@@ -66,7 +66,7 @@ httpd.x86_64                                         2.2.15-56.el6.centos.3     
 ]# restorecon -Rv /data
 ```
 
-5. add User
+5. add User & Web Service
 ```console
 ]# adduser -d /data/www/[ACCOUNT] -g admin [ACCOUNT]
 ]# chmod 750 /data/www/[ACCOUNT]
