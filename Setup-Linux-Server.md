@@ -202,3 +202,20 @@ tmpfs          tmpfs  3.9G     0  3.9G   0% /dev/shm
 ]# mkdir mysql
 ]# mkdir git
 ```
+
+---
+### KT Cloud
+* **CIP 설정** (optional)
+```console
+]# cd /etc/sysconfig/network-scripts/ 
+]# cp ifcfg-eth0 ifcfg-eth1 
+]# vi ifcfg-eth1
+# Xen Virtual Ethernet
+DEVICE=eth1
+BOOTPROTO=dhcp
+ONBOOT=yes
+
+]# service network restart
+]# ifconfig -a
+]# route -n
+```
