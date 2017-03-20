@@ -9,17 +9,17 @@ lazylogic.app@gmail.com
 #### Linux(CentOS)
 * [[Setup Linux Server]]
 
+#### APM (Apache + PHP + MySQL)
+* [[Setup APM on SELinux]]
+
+#### Tomcat
+* [[Setup Tomcat on SELinux]]
+
 #### SVN
-* ToDo : [[Setup SVN on SELinux]]
+* [[Setup SVN on SELinux]]
 
 #### Git
 * [[Setup gitolite on SELinux]]
-
-#### APM (Apache + PHP + MySQL)
-* ToDo : [[Setup APM on SELinux]]
-
-#### Tomcat
-* ToDo : [[Setup Tomcat on SELinux]]
 
 ---
 ## Development
