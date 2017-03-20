@@ -6,6 +6,9 @@ lazylogic.app@gmail.com
 
 ---
 ## Settings
+#### Linux(CentOS)
+* [[Setup Linux Server]]
+
 #### SVN
 * ToDo : [[Setup SVN on SELinux]]
 
