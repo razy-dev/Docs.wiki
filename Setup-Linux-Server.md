@@ -190,6 +190,7 @@ tmpfs          tmpfs  3.9G     0  3.9G   0% /dev/shm
 ```console
 ]# cd /data
 ]# mkdir www
+]# mkdir webapps
 ]# mkdir mysql
 ]# mkdir git
 ```
