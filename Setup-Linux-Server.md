@@ -62,6 +62,14 @@ alias l='ls -al'
 alias df='df -hT'
 ```
 
+* **set Time Zone**
+
+```console
+]# mv /etc/localtime /etc/localtime_org
+]# ln -s /usr/share/zoneinfo/Asia/Seoul /etc/localtime
+```
+
+
 * **set Disable Root Login**
 1. Create account
 ```console
