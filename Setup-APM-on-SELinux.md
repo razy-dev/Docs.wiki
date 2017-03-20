@@ -70,6 +70,7 @@ httpd.x86_64                                         2.2.15-56.el6.centos.3     
 ```console
 ]# adduser -d /data/www/[ACCOUNT] -g admin [ACCOUNT]
 ]# chmod 750 /data/www/[ACCOUNT]
+
 ]# su - [ACCOUNT]
 ]# cd ~
 ]# mkdir [WEB.SERVICE.DOMAIN.COM]
@@ -80,3 +81,5 @@ httpd.x86_64                                         2.2.15-56.el6.centos.3     
 ]# chmod -R 755 ./*
 ```
 
+---
+### setup PHP
