@@ -189,9 +189,9 @@ proc        /proc       proc    defaults        0   0
 ]# mount -a
 ]# df
 Filesystem     Type   Size  Used Avail Use% Mounted on
-/dev/sda1      ext4   233G   14G  208G   7% /
+/dev/xvda      ext4   233G   14G  208G   7% /
 tmpfs          tmpfs  3.9G     0  3.9G   0% /dev/shm
-/dev/sdb       ext4   917G  649M  870G   1% /data
+/dev/xvdb      ext4   917G  649M  870G   1% /data
 ```
 
 4. 기본 디렉토리 생성(Optional)
