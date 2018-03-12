@@ -21,6 +21,9 @@ lazylogic.app@gmail.com
 #### Git
 * [[Setup gitolite on SELinux]]
 
+#### Unix Tips
+* [[Unix Tips]]
+
 ---
 ## Development
 #### libGDX
