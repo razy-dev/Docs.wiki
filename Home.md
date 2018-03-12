@@ -2,7 +2,7 @@ lazylogic.app@gmail.com
 
 ## Overview
 * [[Development Environment]]
-* [[Tip & Memo]]
+* [[Tip n Memo]]
 
 ---
 ## Settings
@@ -20,9 +20,6 @@ lazylogic.app@gmail.com
 
 #### Git
 * [[Setup gitolite on SELinux]]
-
-#### Unix Tips
-* [[Unix Tips]]
 
 ---
 ## Development
